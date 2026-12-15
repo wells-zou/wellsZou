@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.bak_*
+*.csv
+*.len
+*.lis
+*.seq
+*.html
+temp/
